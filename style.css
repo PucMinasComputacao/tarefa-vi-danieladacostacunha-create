@@ -1,0 +1,167 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* GERAL */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0b0b0b;
+    color: #ffffff;
+}
+
+/* HEADER */
+header {
+    background: #000;
+    border-bottom: 1px solid #222;
+}
+
+header h1 {
+    color: #d4af37;
+}
+
+/* NAV */
+nav a {
+    color: #fff !important;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d4af37 !important;
+}
+
+/* BANNER */
+.banner {
+    background: linear-gradient(90deg, #000, #1a1a1a);
+    padding: 40px 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.banner h2 {
+    color: #d4af37;
+    font-size: 28px;
+}
+
+.banner p {
+    margin-top: 10px;
+    color: #ccc;
+}
+
+.banner img {
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* CARDS (substitui .Produto antigo) */
+.card {
+    background: #111;
+    border: none;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+}
+
+.card img {
+    border-radius: 10px 10px 0 0;
+}
+
+/* TEXTO DOS CARDS */
+.card-title {
+    margin: 10px 0;
+    color: #fff;
+}
+
+.card-text {
+    color: #d4af37;
+    font-weight: bold;
+}
+
+/* BOTÃO */
+.btn-primary {
+    margin-top: 10px;
+    background: #d4af37;
+    border: none;
+    color: #000;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background: #b8962e;
+}
+
+/* PROMOÇÕES */
+.promocoes {
+    background: #111;
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid #222;
+    border-radius: 10px;
+}
+
+.promocoes h2 {
+    color: #d4af37;
+}
+
+/* FILTROS / MENU LATERAL */
+.menu_contexto {
+    background: #0f0f0f;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.menu_contexto h3 {
+    margin-bottom: 10px;
+    color: #d4af37;
+}
+
+.menu_contexto a {
+    display: inline-block;
+    margin: 5px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.menu_contexto a:hover {
+    color: #d4af37;
+}
+
+.menu_contexto select {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    background: #000;
+    color: #fff;
+    border: 1px solid #333;
+    border-radius: 5px;
+}
+
+/* FOOTER */
+footer {
+    background: #000;
+    border-top: 1px solid #222;
+}
+
+footer p {
+    margin: 5px 0;
+    color: #aaa;
+}
+
+.redes-sociais a {
+    margin: 0 10px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.redes-sociais a:hover {
+    color: #d4af37;
+}
